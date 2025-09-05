@@ -1,0 +1,23 @@
+# Environment variables
+.env
+.env.local
+
+# Cache and log files
+.alfred_random_file_cache.json
+.alfred_random_file.log
+.alfred_random_file_favorites.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+._*

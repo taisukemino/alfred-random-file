@@ -1,0 +1,376 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>bundleid</key>
+	<string>com.taisuke.randomfile</string>
+	<key>category</key>
+	<string>Productivity</string>
+	<key>connections</key>
+	<dict>
+		<key>0C4E9C4F-9E8D-4B7A-8F2E-1A3B5C7D9F0E</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>2F8E1C3D-5A7B-4E9F-8C1A-3D5F7B9E1C4A</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>1D5F0A2B-3C4E-5F6G-7H8I-9J0K1L2M3N4O</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>3G9F2D4E-6A7B-8C9D-0E1F-2A3B4C5D6E7F</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+		<key>5I1H4F6G-8C9D-0E1F-2G3H-4I5J6K7L8M9N</key>
+		<array>
+			<dict>
+				<key>destinationuid</key>
+				<string>4H0G3E5F-7B8C-9D0E-1F2A-3B4C5D6E7F8G</string>
+				<key>modifiers</key>
+				<integer>0</integer>
+				<key>modifiersubtext</key>
+				<string></string>
+				<key>vitoclose</key>
+				<false/>
+			</dict>
+		</array>
+	</dict>
+	<key>createdby</key>
+	<string>Taisuke Mino</string>
+	<key>description</key>
+	<string>Choose any directory and open a random file from it</string>
+	<key>disabled</key>
+	<false/>
+	<key>name</key>
+	<string>Random File</string>
+	<key>objects</key>
+	<array>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>rf</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemaxsize</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Searching directories...</string>
+				<key>script</key>
+				<string>query="{query}"
+python3 ./main.py browse "$query"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>Type to browse directories</string>
+				<key>title</key>
+				<string>Choose Directory for Random File</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>0C4E9C4F-9E8D-4B7A-8F2E-1A3B5C7D9F0E</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>rf+</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemaxsize</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Searching directories...</string>
+				<key>script</key>
+				<string>query="{query}"
+python3 ./main.py browse "$query"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>Type to browse directories to add as favorite</string>
+				<key>title</key>
+				<string>Add Directory to Favorites</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>1D5F0A2B-3C4E-5F6G-7H8I-9J0K1L2M3N4O</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>query="{query}"
+./random_file.sh "$query"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>2F8E1C3D-5A7B-4E9F-8C1A-3D5F7B9E1C4A</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>query="{query}"
+python3 ./main.py add "$query"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>3G9F2D4E-6A7B-8C9D-0E1F-2A3B4C5D6E7F</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>concurrently</key>
+				<false/>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>script</key>
+				<string>query="{query}"
+python3 ./main.py remove "$query"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>type</key>
+				<integer>0</integer>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.action.script</string>
+			<key>uid</key>
+			<string>4H0G3E5F-7B8C-9D0E-1F2A-3B4C5D6E7F8G</string>
+			<key>version</key>
+			<integer>2</integer>
+		</dict>
+		<dict>
+			<key>config</key>
+			<dict>
+				<key>alfredfiltersresults</key>
+				<false/>
+				<key>alfredfiltersresultsmatchmode</key>
+				<integer>0</integer>
+				<key>argumenttreatemptyqueryasnil</key>
+				<true/>
+				<key>argumenttrimmode</key>
+				<integer>0</integer>
+				<key>argumenttype</key>
+				<integer>1</integer>
+				<key>escaping</key>
+				<integer>102</integer>
+				<key>keyword</key>
+				<string>rf-</string>
+				<key>queuedelaycustom</key>
+				<integer>3</integer>
+				<key>queuedelayimmediatelyinitially</key>
+				<true/>
+				<key>queuedelaymode</key>
+				<integer>0</integer>
+				<key>queuemaxsize</key>
+				<integer>1</integer>
+				<key>runningsubtext</key>
+				<string>Loading favorites...</string>
+				<key>script</key>
+				<string>query="{query}"
+python3 ./main.py removelist "$query"</string>
+				<key>scriptargtype</key>
+				<integer>0</integer>
+				<key>scriptfile</key>
+				<string></string>
+				<key>subtext</key>
+				<string>Type to search favorites to remove</string>
+				<key>title</key>
+				<string>Remove Favorite Directory</string>
+				<key>type</key>
+				<integer>0</integer>
+				<key>withspace</key>
+				<true/>
+			</dict>
+			<key>type</key>
+			<string>alfred.workflow.input.scriptfilter</string>
+			<key>uid</key>
+			<string>5I1H4F6G-8C9D-0E1F-2G3H-4I5J6K7L8M9N</string>
+			<key>version</key>
+			<integer>3</integer>
+		</dict>
+	</array>
+	<key>readme</key>
+	<string># Random File - Alfred Workflow
+
+Browse directories and randomly select a file from them.
+
+## Commands
+
+- rf - Browse directories and pick a random file
+- rf+ - Add directory to favorites (with visual folder picker!)
+- rf- - Remove directory from favorites
+
+## How it works
+
+1. Type rf in Alfred
+2. Search or select a directory 
+3. Random file opens in Finder
+
+Favorites show at the top with ⭐ when using rf.
+
+## Easy Configuration
+
+After installing:
+
+1. Right-click the workflow in Alfred Preferences → "Configure Workflow"
+2. To set search paths (directories where the workflow will look for files):
+   - Drag folders from Finder to get their full paths
+   - Copy and paste into the "search_paths" field (comma-separated)
+3. To set priority folders (folders that appear first in search results):
+   - Add folder names to "priority_dirs" field (comma-separated)
+   - These must be folder names that exist within your search_paths
+   - Example: If ~/Documents/Movies is in search_paths, use categories like SciFi, Drama, Comedy</string>
+	<key>uidata</key>
+	<dict>
+		<key>0C4E9C4F-9E8D-4B7A-8F2E-1A3B5C7D9F0E</key>
+		<dict>
+			<key>xpos</key>
+			<integer>160</integer>
+			<key>ypos</key>
+			<integer>160</integer>
+		</dict>
+		<key>1D5F0A2B-3C4E-5F6G-7H8I-9J0K1L2M3N4O</key>
+		<dict>
+			<key>xpos</key>
+			<integer>160</integer>
+			<key>ypos</key>
+			<integer>280</integer>
+		</dict>
+		<key>2F8E1C3D-5A7B-4E9F-8C1A-3D5F7B9E1C4A</key>
+		<dict>
+			<key>xpos</key>
+			<integer>460</integer>
+			<key>ypos</key>
+			<integer>160</integer>
+		</dict>
+		<key>3G9F2D4E-6A7B-8C9D-0E1F-2A3B4C5D6E7F</key>
+		<dict>
+			<key>xpos</key>
+			<integer>460</integer>
+			<key>ypos</key>
+			<integer>280</integer>
+		</dict>
+		<key>4H0G3E5F-7B8C-9D0E-1F2A-3B4C5D6E7F8G</key>
+		<dict>
+			<key>xpos</key>
+			<integer>460</integer>
+			<key>ypos</key>
+			<integer>400</integer>
+		</dict>
+		<key>5I1H4F6G-8C9D-0E1F-2G3H-4I5J6K7L8M9N</key>
+		<dict>
+			<key>xpos</key>
+			<integer>160</integer>
+			<key>ypos</key>
+			<integer>400</integer>
+		</dict>
+	</dict>
+	<key>variables</key>
+	<dict>
+		<key>search_paths</key>
+		<string></string>
+		<key>priority_dirs</key>
+		<string></string>
+	</dict>
+	<key>variablesdescription</key>
+	<string>search_paths: (1) CONFIGURE THIS FIRST - Drag folders from Finder to get their paths, then paste here separated by commas. Examples: ~/Dropbox,~/Documents,~/Desktop
+
+priority_dirs: (2) OPTIONAL - Folder names to search first in Dropbox (case-sensitive). Examples: Movies,Photos,Projects</string>
+	<key>version</key>
+	<string>1.0</string>
+	<key>webaddress</key>
+	<string></string>
+</dict>
+</plist>
